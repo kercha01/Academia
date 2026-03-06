@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Power Gym - Transforme seu corpo e sua mente com treinos, planos e acompanhamento profissional." />
+    <meta name="keywords" content="academia, gym, treino, musculação, fitness, personal trainer, planos gym" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:title" content="Power Gym" />
+    <meta property="og:description" content="Power Gym - treinos, planos e equipe especializada para você alcançar seus objetivos." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com" />
+    <meta property="og:image" content="https://example.com/Image/pexels-jonathanborba-13885345.jpg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Power Gym" />
+    <meta name="twitter:description" content="Treinos, planos e equipe especializada para alcançar seus objetivos." />
+    <meta name="twitter:image" content="https://example.com/Image/pexels-jonathanborba-13885345.jpg" />
+
+    <link rel="canonical" href="https://example.com" />
+
+    <title>Power Gym</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SportsActivityLocation",
+        "name": "Power Gym",
+        "description": "Academia com treinos personalizados, equipe especializada e ambiente motivador.",
+        "url": "https://example.com",
+        "image": "https://example.com/Image/pexels-jonathanborba-13885345.jpg",
+        "telephone": "(00) 0000-0000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua do Treino, 123",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "postalCode": "01000-000",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -23.55052,
+          "longitude": -46.633308
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "05:00",
+            "closes": "23:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00",
+            "closes": "18:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">
+          <span class="brand__icon" aria-hidden="true">💪</span>
+          <span class="brand__name">Power Gym</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a href="#home" class="nav-link">Início</a>
+          <a href="#sobre" class="nav-link">Sobre</a>
+          <a href="#planos" class="nav-link">Planos</a>
+          <a href="#aulas" class="nav-link">Aulas</a>
+          <a href="#equipe" class="nav-link">Equipe</a>
+          <a href="#horarios" class="nav-link">Horários</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+          <a href="#galeria" class="nav-link">Galeria</a>
+          <a href="#contato" class="nav-link">Contato</a>
+        </nav>
+
+        <a class="btn btn--primary" href="#contato">Teste Grátis</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Supere seus limites. Conquiste resultados.</h1>
+            <p>Treinos personalizados, equipe especializada e ambiente motivador. Escolha o seu plano e comece hoje mesmo.</p>
+
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="#planos">Ver Planos</a>
+              <a class="btn btn--secondary" href="#contato">Fale conosco</a>
+            </div>
+          </div>
+
+          <div class="hero-media" aria-hidden="true">
+            <div class="hero-card">
+              <p class="hero-card__title">+30</p>
+              <p class="hero-card__subtitle">Aulas por semana</p>
+            </div>
+
+            <div class="hero-card">
+              <p class="hero-card__title">24h</p>
+              <p class="hero-card__subtitle">Acesso livre</p>
+            </div>
+
+            <div class="hero-card">
+              <p class="hero-card__title">+150</p>
+              <p class="hero-card__subtitle">Alunos satisfeitos</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="section section--alt">
+        <div class="container">
+          <div class="section-header">
+            <h2>Quem somos</h2>
+            <p>Há anos ajudamos pessoas a alcançar seus objetivos com treinos inteligentes, equipe qualificada e um ambiente que inspira.</p>
+          </div>
+
+          <div class="grid grid--3">
+            <div class="feature">
+              <h3>Treinadores certificados</h3>
+              <p>Profissionais preparados para montar treinos personalizados e acompanhar sua evolução.</p>
+            </div>
+
+            <div class="feature">
+              <h3>Equipamentos modernos</h3>
+              <p>Máquinas e acessórios de ponta para todas as modalidades e níveis.</p>
+            </div>
+
+            <div class="feature">
+              <h3>Ambiente acolhedor</h3>
+              <p>Espaços limpos e climatizados, com música motivadora e atendimento humanizado.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="planos" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Planos</h2>
+            <p>Encontre o plano ideal para você: entre em forma, ganhe massa muscular ou mantenha-se ativo.</p>
+          </div>
+
+          <div class="grid grid--3">
+            <div class="card card--highlight">
+              <h3>Mensal</h3>
+              <p class="price">R$ 99 <span>/mês</span></p>
+              <ul class="card-list">
+                <li>Acesso completo à academia</li>
+                <li>1 avaliação física</li>
+                <li>Desconto em suplementos</li>
+              </ul>
+              <a class="btn btn--primary btn--block" href="#contato">Assinar</a>
+            </div>
+
+            <div class="card">
+              <h3>Trimestral</h3>
+              <p class="price">R$ 270 <span>/3 meses</span></p>
+              <ul class="card-list">
+                <li>Treino personalizado</li>
+                <li>2 avaliações físicas</li>
+                <li>1 aula de brinde por semana</li>
+              </ul>
+              <a class="btn btn--primary btn--block" href="#contato">Assinar</a>
+            </div>
+
+            <div class="card">
+              <h3>Anual</h3>
+              <p class="price">R$ 960 <span>/ano</span></p>
+              <ul class="card-list">
+                <li>Consultoria nutricional</li>
+                <li>Acesso VIP à sauna</li>
+                <li>1 mês grátis</li>
+              </ul>
+              <a class="btn btn--primary btn--block" href="#contato">Assinar</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="aulas" class="section section--alt">
+        <div class="container">
+          <div class="section-header">
+            <h2>Aulas em destaque</h2>
+            <p>Programação semanal completa com profissionais experientes.</p>
+          </div>
+
+          <div class="grid grid--3">
+            <div class="class-card">
+              <h3>Funcional</h3>
+              <p>Melhore sua resistência, mobilidade e força com treinos dinâmicos.</p>
+            </div>
+
+            <div class="class-card">
+              <h3>Musculação</h3>
+              <p>Treinos estruturados para ganho de força e hipertrofia.</p>
+            </div>
+
+            <div class="class-card">
+              <h3>HIIT</h3>
+              <p>Queime gordura com sessões intensas e curtas.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="equipe" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Equipe</h2>
+            <p>Profissionais qualificados prontos para guiar seu treino com segurança e foco.</p>
+          </div>
+
+          <div class="grid grid--3 trainers">
+            <div class="trainer-card">
+              <div class="trainer-avatar" aria-hidden="true"></div>
+              <h3>Fernanda</h3>
+              <p>Personal Trainer & especialização em hipertrofia.</p>
+            </div>
+
+            <div class="trainer-card">
+              <div class="trainer-avatar" aria-hidden="true"></div>
+              <h3>Gustavo</h3>
+              <p>Treinador funcional e mobilidade.</p>
+            </div>
+
+            <div class="trainer-card">
+              <div class="trainer-avatar" aria-hidden="true"></div>
+              <h3>Ana Paula</h3>
+              <p>Nutricionista esportiva e coach motivacional.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="horarios" class="section section--alt">
+        <div class="container">
+          <div class="section-header">
+            <h2>Horários</h2>
+            <p>Escolha os horários que combinam com sua rotina — temos opções para todos os dias.</p>
+          </div>
+
+          <div class="schedule">
+            <div class="schedule-row schedule-header">
+              <div class="schedule-day">Dia</div>
+              <div class="schedule-cell">Manhã</div>
+              <div class="schedule-cell">Tarde</div>
+              <div class="schedule-cell">Noite</div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-day">Seg</div>
+              <div class="schedule-cell">Funcional – 6h</div>
+              <div class="schedule-cell">Musculação – 15h</div>
+              <div class="schedule-cell">HIIT – 19h</div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-day">Ter</div>
+              <div class="schedule-cell">Pilates – 7h</div>
+              <div class="schedule-cell">Treino de força – 16h</div>
+              <div class="schedule-cell">Natação – 20h</div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-day">Qua</div>
+              <div class="schedule-cell">Spinning – 6h</div>
+              <div class="schedule-cell">Circuito – 15h</div>
+              <div class="schedule-cell">Yoga – 19h</div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-day">Qui</div>
+              <div class="schedule-cell">Funcional – 6h</div>
+              <div class="schedule-cell">Musculação – 16h</div>
+              <div class="schedule-cell">HIIT – 19h</div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-day">Sex</div>
+              <div class="schedule-cell">Circuito – 7h</div>
+              <div class="schedule-cell">Treino livre – 16h</div>
+              <div class="schedule-cell">BodyPump – 19h</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>FAQ</h2>
+            <p>Perguntas comuns para que você comece com segurança.</p>
+          </div>
+
+          <div class="faq">
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                Como faço para iniciar a primeira avaliação?
+              </button>
+              <div class="faq-answer" hidden>
+                <p>Basta entrar em contato pelo formulário ou WhatsApp e agendaremos a avaliação gratuita para conhecer seus objetivos.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                Posso mudar meu plano no meio do mês?
+              </button>
+              <div class="faq-answer" hidden>
+                <p>Sim! É possível migrar entre planos facilmente. Converse com nossa equipe para ajustar o melhor valor e benefício para você.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                Preciso de experiência prévia para participar das aulas?
+              </button>
+              <div class="faq-answer" hidden>
+                <p>Não. Todas as aulas são pensadas para diferentes níveis e nossa equipe orienta do iniciante ao avançado.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="galeria" class="section section--alt">
+        <div class="container">
+          <div class="section-header">
+            <h2>Galeria</h2>
+            <p>Conheça nossa estrutura e sinta-se em casa antes de nos visitar.</p>
+          </div>
+
+          <div class="gallery">
+            <img src="Image/pexels-olly-3928538.jpg" alt="Treino com halteres" />
+            <img src="Image/pexels-anete-lusina-4793229.jpg" alt="Espaço de musculação" />
+            <img src="Image/pexels-cottonbro-4754008.jpg" alt="Atleta treinando" />
+            <img src="Image/pexels-jonathanborba-13885345.jpg" alt="Visão da academia" />
+            <img src="Image/pexels-olly-3931370.jpg" alt="Treino com barra" />
+            <img src="Image/pexels-sabel-blanco-662810-1480510.jpg" alt="Treinador orientando aluno" />
+            <img src="Image/pexels-pixabay-416778.jpg" alt="Pessoas malhando" />
+            <img src="Image/pexels-alesiakozik-7289238.jpg" alt="Fotos da academia" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Depoimentos</h2>
+            <p>Veja o que nossos alunos dizem sobre a transformação que alcançaram.</p>
+          </div>
+
+          <div class="testimonials">
+            <blockquote class="testimonial">
+              <p>"A equipe sempre me motivou. Perdi 8kg em 2 meses e ainda ganhei confiança."</p>
+              <cite>– Ana Silva</cite>
+            </blockquote>
+
+            <blockquote class="testimonial">
+              <p>"Os treinos são desafiadores, mas fiquei surpreso com a evolução rápida."</p>
+              <cite>– Carlos Pereira</cite>
+            </blockquote>
+
+            <blockquote class="testimonial">
+              <p>"Ambiente impecável e professores atenciosos. Recomendo para todos."</p>
+              <cite>– Júlia Costa</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="section section--alt">
+        <div class="container">
+          <div class="section-header">
+            <h2>Contato</h2>
+            <p>Tem dúvidas ou quer agendar uma avaliação gratuita? Mande uma mensagem.</p>
+          </div>
+
+          <div class="map" aria-label="Mapa da localização da academia">
+            <iframe
+              src="https://www.google.com/maps?q=-23.55052,-46.633308&hl=pt&z=15&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Mapa da localização da Power Gym"
+            ></iframe>
+          </div>
+
+          <div class="grid grid--2 contact-grid">
+            <div class="contact-details">
+              <h3>Fale conosco</h3>
+              <p><strong>Endereço:</strong> Rua do Treino, 123 – São Paulo, SP</p>
+              <p><strong>Telefone:</strong> (11) 99999-9999</p>
+              <p><strong>E-mail:</strong> contato@powergym.com</p>
+              <p><strong>Horário:</strong> Seg – Sex: 5h–23h • Sáb: 7h–18h</p>
+
+              <a class="btn btn--secondary" href="https://wa.me/244000000000" target="_blank" rel="noreferrer">Enviar WhatsApp</a>
+            </div>
+
+            <form class="contact-form" action="#" method="post" onsubmit="return handleContactSubmit(event)">
+              <label>
+                Nome
+                <input type="text" name="nome" required placeholder="Seu nome" />
+              </label>
+
+              <label>
+                E-mail
+                <input type="email" name="email" required placeholder="seu@exemplo.com" />
+              </label>
+
+              <label>
+                Mensagem
+                <textarea name="mensagem" required placeholder="Como podemos ajudar?" rows="4"></textarea>
+              </label>
+
+              <button type="submit" class="btn btn--primary btn--block">Enviar mensagem</button>
+              <p class="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Power Gym. Todos os direitos reservados.</p>
+        <p> Virgilio Fernando.</p>
+        <div class="footer-links">
+          <a href="#home">Início</a>
+          <a href="#planos">Planos</a>
+          <a href="#aulas">Aulas</a>
+          <a href="#equipe">Equipe</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Voltar ao topo" type="button">↑</button>
+
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Visualização da imagem" id="lightbox">
+      <div class="lightbox__content">
+        <button class="lightbox__close" type="button" aria-label="Fechar">×</button>
+        <img class="lightbox__image" src="" alt="" />
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker
+          .register('sw.js')
+          .catch((err) => console.warn('SW registration failed:', err));
+      }
+    </script>
+  </body>
+</html>
