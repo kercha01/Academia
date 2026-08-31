@@ -1,5 +1,4 @@
 # Power Gym 🏋️
-# Power Gym 🏋️
 
 > A modern, responsive static website for a gym.
 
