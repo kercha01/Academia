@@ -2,6 +2,8 @@
 
 A modern, responsive static website for a gym, built with HTML, CSS, and JavaScript.
 
+![Power Gym Preview](swappy-20260831-150321.png)
+
 The project focuses on responsive design, interactive UI components, Progressive Web App (PWA) features, and basic SEO optimization.
 
 ## ✨ Features
